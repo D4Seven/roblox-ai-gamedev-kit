@@ -6,7 +6,7 @@ Free skills, a tools library and a beginner's guide for making Roblox games with
   real work), 🟡 (we've tried it) or ⚪ (not tried yet).
 - [skills/](skills) has 8 free skills for your AI. They work in Claude Code, Codex and other agents that read
   SKILL.md files.
-- The [Releases page](../../releases/latest) has every skill as a zip, plus one zip with all of them.
+- The [Releases page](https://github.com/D4Seven/roblox-ai-gamedev-kit/releases/latest) has every skill as a zip, plus one zip with all of them.
 
 ## Your first hour
 
