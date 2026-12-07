@@ -1,3 +1,5 @@
+![Roblox AI game dev kit](assets/banner.webp)
+
 # Roblox AI game dev kit
 
 Free skills, a tools library and a beginner's guide for making Roblox games with AI.
