@@ -15,7 +15,7 @@ link checkers but open fine in a browser.
 
 "Paid" means credits or a subscription. "No licence stated" means you can read the code, but you can't copy or ship it.
 
-The list has 76 entries: 10 proven, 34 tried and 32 not tried yet.
+The list has 76 entries: 10 proven, 36 tried and 30 not tried yet.
 
 The proven ones are Claude Code, ChatGPT/Codex for planning and reference pictures, Roblox Studio's built-in MCP,
 Blender by script, Studio's "Save to Roblox" for animations, our beam-slash method, Gemini in Google AI Studio for
@@ -68,8 +68,8 @@ A skill is a folder of instructions your AI reads before a job. To install one, 
 |---|---|---|---|---|
 | ⚪ | Stud-UI-Clean-Roblox | A skill plus a tested Luau kit for chunky "simulator" UI: buttons, windows, shops, HUD, slots, 1,022 icons, motion. Best for prototypes. | MIT | https://github.com/TemporaryLooker22/Stud-UI-Clean-Roblox |
 | ⚪ | Check-UI-Clean-Roblox | A basic, clean UI skill. The person who shared it posted a result made with it. | No licence stated | https://github.com/AveniumProject/Check-UI-Clean-Roblox |
-| ⚪ | ui-ux-pro-max | General UI/UX design knowledge for agents (not Roblox-specific). | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
-| 🟡 | unslop | Turns AI-looking UI into a designed interface. Installed, rarely used. | CC BY 4.0 (keep the credit) | https://x.com/heydamir (author) |
+| 🟡 | ui-ux-pro-max | General UI/UX design knowledge for agents (not Roblox-specific). Installed, switched off for now. | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
+| 🟡 | unslop | Turns AI-looking UI into a designed interface. Installed, rarely used. | CC-BY-4.0 (keep the credit) | https://github.com/heydamir/unslop |
 
 ### Ours (in this repo)
 
@@ -94,14 +94,14 @@ a GitHub plugin you don't trust, and read the repo first.
 | | Plugin | What it's for | Licence | Link |
 |---|---|---|---|---|
 | 🟡 | agent-skills (Addy Osmani) | Engineering workflows as skills (plan, test, review, ship). Installed. | MIT | https://github.com/addyosmani/agent-skills |
-| 🟡 | Ponytail | Makes the AI write as little code as possible, which saves tokens. We switched it off for art and build work because it pushed for the smallest change everywhere. It's fine for small code fixes. | MIT | https://github.com/DietrichGebert/ponytail |
+| 🟡 | Ponytail | Makes the AI write as little code as possible, which saves tokens. We switched it off because it pushed for the smallest change everywhere, even in art and build work. It's fine for small code fixes. | MIT | https://github.com/DietrichGebert/ponytail |
 | ⚪ | ECC | Makes the AI plan, test, build, review its own code and remember what it learned. | MIT | https://github.com/affaan-m/ECC |
 | ⚪ | claude-obsidian | Uses Obsidian notes as Claude's long-term memory. | MIT | https://github.com/AgriciDaniel/claude-obsidian |
 | ⚪ | Graphify | Turns a codebase, its docs and PDFs into a knowledge graph your AI can query. | Apache-2.0 | https://github.com/Graphify-Labs/graphify |
 | ⚪ | Impeccable | Design terms and a check for generic-looking AI UI. | Apache-2.0 | https://github.com/pbakaus/impeccable |
 | ⚪ | OmniRoute | Self-hosted router for many AI providers' free tiers, with your own keys. Your prompts go to third parties, so never send unreleased game code or keys through it. | MIT | https://github.com/cheaper-inference/OmniRoute |
 | ⚪ | HyperFrames (HeyGen) | Renders HTML/CSS animation to MP4, for devlogs and promos. | Apache-2.0 | https://github.com/heygen-com/hyperframes |
-| ⚪ | CLI-Anything | Wraps desktop software in a command line so agents can drive it. | Apache-2.0 | https://github.com/HKUDS/CLI-Anything |
+| 🟡 | CLI-Anything | Wraps desktop software in a command line so agents can drive it. Installed. | Apache-2.0 | https://github.com/HKUDS/CLI-Anything |
 | 🟡 | Agency agents | 48+ ready-made specialist agents, including a game designer, a Roblox scripter and QA. We call only the 1-3 a task needs. | MIT | https://github.com/msitarzewski/agency-agents |
 | 🟡 | last30days | Researches what people said about a topic in the last 30 days (Reddit, X, YouTube, GitHub). Installed, rarely used. | MIT | https://github.com/mvanhorn/last30days-skill |
 | 🟡 | effortless | Picks the AI's reasoning effort per prompt to save usage. | MIT | https://github.com/HeyCubit/effortless |
@@ -172,7 +172,7 @@ a GitHub plugin you don't trust, and read the repo first.
 |---|---|---|---|---|
 | ✅ | Google AI Studio (Gemini) | Watches YouTube tutorials frame by frame. Check its numbers against a real frame. | Free tier | https://aistudio.google.com |
 | ✅ | Obsidian | A notes app your AI reads before it builds, so every lesson becomes a rule. | Free | https://obsidian.md |
-| 🟡 | watch skill | Downloads a video with yt-dlp and gives your AI frames and a transcript. Some PCs block yt-dlp; use the browser there. | MIT | (skill) |
+| 🟡 | watch skill | Downloads a video with yt-dlp and gives your AI frames and a transcript. Some PCs block yt-dlp; use the browser there. | MIT | https://github.com/bradautomates/claude-video |
 | 🟡 | browser-harness | Lets your agent use your real, signed-in Chrome. | MIT | https://github.com/browser-use/browser-harness |
 
 ## 11. Code tooling

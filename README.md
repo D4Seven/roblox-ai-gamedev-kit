@@ -9,6 +9,8 @@ Free skills, a tools library and a beginner's guide for making Roblox games with
 - [skills/](skills) has 8 free skills for your AI. They work in Claude Code, Codex and other agents that read
   SKILL.md files.
 - The [Releases page](https://github.com/D4Seven/roblox-ai-gamedev-kit/releases/latest) has every skill as a zip, plus one zip with all of them.
+- [UNRELATED_SKILLS.md](UNRELATED_SKILLS.md) lists 97 skills and tools for work outside Roblox: research, coding,
+  design, video, writing and marketing.
 
 ## Your first hour
 
@@ -49,6 +51,26 @@ Each skill folder has a README that says what it needs and gives an example prom
 - arjun988's 94 Blender skills: https://github.com/arjun988/blender-skills
 
 [LIBRARY.md](LIBRARY.md) has the full list and says which ones we've tested.
+
+## Skills unrelated to Roblox dev
+
+[UNRELATED_SKILLS.md](UNRELATED_SKILLS.md) lists 97 skills, plugins and MCP servers for other work, with each one's
+real link, its licence and our ✅ / 🟡 / ⚪ mark:
+
+| Section | What's in it |
+|---|---|
+| Research and reading the web | Agent Reach, last30days, Graphify, Firecrawl, Context7, Scrapling |
+| Coding: plans, reviews and safety | Superpowers, gstack, Plannotator, Claude HUD, Claude Code Setup |
+| Browser control and testing | Playwright MCP, Chrome DevTools MCP, Agent Browser, Browser Use |
+| Design and front-end | UI UX Pro Max, Impeccable, Hallmark, Awesome DESIGN.md, Diagram Design |
+| Video, voice and images | Remotion, HyperFrames, yt-dlp, faster-whisper, Chatterbox, Handy |
+| Memory, notes and saving tokens | Claude-Mem, Caveman, Obsidian Skills, Ollama |
+| Writing, SEO and marketing | Humanizer, Marketing Skills, Claude SEO, GEO-SEO, Postiz |
+| Ads and analytics | Claude Ads, Google Ads MCP, Meta Ads MCP, Google Analytics MCP |
+| Office work, automation and business | Anthropic's skills, Google Workspace MCP, n8n MCP, Stripe AI toolkit, Paperclip |
+| Agent teams and second opinions | LLM Council, Agency agents, Awesome Claude Code subagents |
+
+Most of them we haven't tested yet, and the page says so for each one.
 
 ## Videos to watch first
 
